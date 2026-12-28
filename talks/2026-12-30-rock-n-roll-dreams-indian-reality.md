@@ -7,6 +7,7 @@ date: '2026-12-30'
 field: Music
 category: Ideas & culture
 poster: 2026-12-30.jpg
+tickets_url: https://sortmyscene.com/event/pune-knowledge-on-tap-rock-n-roll-dreams-indian-reality-dec-30-2026
 ---
 
 A year-end special, on a Wednesday. Vineet Alurkar and Dhruv Bhate read from their book,
