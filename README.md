@@ -95,6 +95,12 @@ or audience photographs without the permission of the people concerned.
 - `site.yaml`: venue, WhatsApp link, the evening's schedule, organizers, press links.
 - `templates/home.html`: the home page.
 
+## Short links
+
+`puneknot.com/join` forwards to the WhatsApp community link in `site.yaml`. Short links are
+listed in `redirects` in `build.py`; the host serves only static files, so each one is a small
+page that forwards at once.
+
 ## Build it on your own machine
 
 ```

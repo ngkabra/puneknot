@@ -164,6 +164,11 @@ def main() -> None:
     for page in pages:
         write(f"{page['slug']}/index.html", page.get("template", "page.html"), page=page, here=page["slug"])
     write("404.html", "404.html", here="")
+    # Short links (puneknot.com/join). The host serves static files only, so these are
+    # HTML pages that forward at once, not server redirects.
+    redirects = {"join": ("Join the WhatsApp community", site["whatsapp"])}
+    for slug, (title, target) in redirects.items():
+        write(f"{slug}/index.html", "redirect.html", title=title, target=target)
 
     urls = ["/", "/talks/"] + [f"/talks/{t['slug']}/" for t in talks] + [f"/{p['slug']}/" for p in pages]
     (OUT / "sitemap.txt").write_text("\n".join(site["url"] + u for u in urls) + "\n")

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{{ title }} | {{ site.short_name }}</title>
+<meta property="og:title" content="{{ title }} | {{ site.short_name }}">
+<meta property="og:description" content="{{ site.name }} (KnOT): {{ site.tagline }}">
+<meta property="og:image" content="{{ site.url }}/static/img/logo-800.png">
+<meta http-equiv="refresh" content="0; url={{ target }}">
+<script>location.replace({{ target|tojson }});</script>
+</head>
+<body>
+<p>Taking you to <a href="{{ target }}">{{ title }}</a>…</p>
+</body>
+</html>
