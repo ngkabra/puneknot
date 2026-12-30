@@ -101,6 +101,9 @@ or audience photographs without the permission of the people concerned.
 listed in `redirects` in `build.py`; the host serves only static files, so each one is a small
 page that forwards at once.
 
+`puneknot.com/joinqr` shows a QR code for `puneknot.com/join`, to put on a screen or print
+(`static/img/join-community-qr.png`, page `templates/joinqr.html`).
+
 ## Build it on your own machine
 
 ```

@@ -169,6 +169,8 @@ def main() -> None:
     redirects = {"join": ("Join the WhatsApp community", site["whatsapp"])}
     for slug, (title, target) in redirects.items():
         write(f"{slug}/index.html", "redirect.html", title=title, target=target)
+    # puneknot.com/joinqr: the QR code for /join, to show on a screen or print.
+    write("joinqr/index.html", "joinqr.html")
 
     urls = ["/", "/talks/"] + [f"/talks/{t['slug']}/" for t in talks] + [f"/{p['slug']}/" for p in pages]
     (OUT / "sitemap.txt").write_text("\n".join(site["url"] + u for u in urls) + "\n")
